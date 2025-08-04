@@ -1,4 +1,4 @@
-package com.example.sixx.services;
+package com.example.sixx.services.admin;
 
 import com.example.sixx.dto.CategoryDTO;
 import com.example.sixx.entity.CategoryEntity;

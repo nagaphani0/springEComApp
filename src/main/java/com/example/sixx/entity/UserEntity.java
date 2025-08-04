@@ -1,8 +1,12 @@
 package com.example.sixx.entity;
 
+import com.example.sixx.enums.OrderStatus;
 import com.example.sixx.enums.UserRole;
 import jakarta.persistence.*;
 import lombok.Data;
+
+import java.util.Date;
+import java.util.UUID;
 
 @Entity
 //@Data
@@ -11,6 +15,7 @@ public class UserEntity {
 
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
+    @Column(name = "user_id")
     private Long id;
     private String name;
     private String email;

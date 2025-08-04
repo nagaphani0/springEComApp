@@ -3,7 +3,7 @@ package com.example.sixx.controller;
 import com.example.sixx.dto.ProductDTO;
 import com.example.sixx.entity.ProductEntity;
 import com.example.sixx.repo.CategoryRepository;
-import com.example.sixx.services.ProductService;
+import com.example.sixx.services.admin.ProductService;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
@@ -37,9 +37,10 @@ public class ProductController {
         List<ProductEntity> products = service.getCatId(id);
         return ResponseEntity.ok(products);
     }
-    @GetMapping("/product/{id}")
-    public ResponseEntity<Void> deletePro(@PathVariable Long id) {
-        return ResponseEntity.ok(service.deletePro(id));
-
-}}
+//    @GetMapping("/product/{id}")
+//    public ResponseEntity<Void> deletePro(@PathVariable Long id) {
+//        return ResponseEntity.ok(service.deletePro(id));
+//
+//}
+}
 
