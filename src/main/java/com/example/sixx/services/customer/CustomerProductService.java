@@ -13,14 +13,13 @@ public class CustomerProductService {
 
     @Autowired
     private ProductRepository productRepository;
-//    @Autowired
-//    private CategoryRepository categoryRepository;
 
     public List<ProductEntity> allProduct(){
         return productRepository.findAll();
 
     }
-    public List<ProductEntity> getProductName(String name){
+    public List<ProductEntity> getProductNames(String name){
+
         return productRepository.findAllByNameContaining(name);
     }
 }

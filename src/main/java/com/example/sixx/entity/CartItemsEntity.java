@@ -13,7 +13,7 @@ public class CartItemsEntity {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     @Column(name = "cart_item_id")
     private Long id;
-    private Long price;
+    private Double price;
     private Long quantity;
 
     @ManyToOne(fetch = FetchType.LAZY,optional = false)
@@ -38,11 +38,11 @@ public class CartItemsEntity {
         this.id = id;
     }
 
-    public Long getPrice() {
+    public Double getPrice() {
         return price;
     }
 
-    public void setPrice(Long price) {
+    public void setPrice(Double price) {
         this.price = price;
     }
 

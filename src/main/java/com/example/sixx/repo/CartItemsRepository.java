@@ -6,6 +6,6 @@ import com.example.sixx.enums.OrderStatus;
 import org.springframework.data.jpa.repository.JpaRepository;
 
 public interface CartItemsRepository extends JpaRepository<CartItemsEntity, Long> {
-    CartItemsEntity findByProductIdAndOrderIdAndId();
+//    CartItemsEntity findByProductIdAndOrderIdAndId();
 
 }

@@ -1,4 +1,4 @@
-package com.example.sixx.controller;
+package com.example.sixx.controller.admin;
 
 import com.example.sixx.dto.ProductDTO;
 import com.example.sixx.entity.ProductEntity;
@@ -32,8 +32,8 @@ public class ProductController {
         List<ProductEntity> products = service.getProductName(name);
         return ResponseEntity.ok(products);
     }
-    @GetMapping("/catid/{id}")
-    public ResponseEntity<List<ProductEntity>> getCatId(@PathVariable Long id) {
+    @GetMapping("/getCatDataById/{id}")
+    public ResponseEntity<List<ProductEntity>> getCatDataById(@PathVariable Long id) {
         List<ProductEntity> products = service.getCatId(id);
         return ResponseEntity.ok(products);
     }

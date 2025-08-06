@@ -40,6 +40,7 @@ public class AuthService {
 
         UserDTO userDto=new UserDTO();
         userDto.setId(createdUser.getId());
+        userDto.setName(createdUser.getName());
         userDto.setEmail(createdUser.getEmail());
         userDto.setPassword(createdUser.getPassword());
 
